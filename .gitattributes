@@ -1,3 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
 *.sb3 filter=lfs diff=lfs merge=lfs -text
+# Small projects stored as regular files, not Git LFS
+"The Golden Ratio/The Golden Ratio.sb3" -filter -diff -merge -text
+"Nightguard Test 3D/Nightguard Test 3D.sb3" -filter -diff -merge -text
